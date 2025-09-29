@@ -1,0 +1,193 @@
+section {
+  padding: 20px;
+}  
+
+.hero {
+  position: relative;
+  height: 93dvh;
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  border-radius: 5px;
+  padding: 5px;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.hero-content h1 {
+  font-size: xxx-large;
+  color: #fff;
+}
+
+.hero-content p {
+  font-size: large;
+  color: #fff;
+  padding: 20px;
+}
+ #quote-text {
+  transition: opacity 0.3s ease-in-out; /* smooth fade */
+}
+.main-content {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+}
+
+.mindfulness-section {
+  background: #fff;
+  margin-bottom: 2rem;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.mindfulness-section h2 {
+  text-align: center;
+  color: #442e8b;
+  margin-bottom: 0.5rem;
+}
+
+.section-description {
+  text-align: center;
+  color: #57575f;
+  max-width: 600px;
+  margin: 0 auto 1.5rem auto;
+}
+
+/* Breathing Circle */
+.breathing-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 2rem 0;
+  min-height: 250px;
+}
+
+.breathing-circle {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: #EDF7EF;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #34396d;
+  box-shadow: 0 0 20px rgba(122, 114, 230, 0.3);
+  animation: breathe 8s ease-in-out infinite;
+}
+
+@keyframes breathe {
+  0%, 100% {
+    transform: scale(1);
+    background-color: #d8f0dc;
+  }
+  50% {
+    transform: scale(1.2);
+    background-color: #EDF7EF;
+  }
+}
+
+.timer-section {
+  text-align: center;
+}
+
+.timer {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #2c3e50;
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  background: #f0faff;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+.timer-controls {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.timer-btn {
+  background: #3498db;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.timer-btn:hover {
+  background: #217dbb;
+}
+
+.session-tracker {
+  margin-top: 0.8rem;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+/* Sounds Section */
+.ambient-sound-section {
+  text-align: center;
+}
+
+.sound-controls {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.sound-btn {
+  background: #fff;
+  border: 2px solid #3498db;
+  color: #3498db;
+  padding: 0.8rem 1.2rem;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.sound-btn:hover {
+  background: #3498db;
+  color: white;
+}
+
+.sound-btn.active {
+  background: #1a66bc;
+  border-color: #166ba0;
+  color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero img {
+    margin-top: 1.5rem;
+    max-width: 90%;
+  }
+  .main-content {
+    grid-template-columns: 1fr;
+  }
+}

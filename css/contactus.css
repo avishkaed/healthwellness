@@ -1,0 +1,118 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0; padding: 0;
+  background: #f9f9f9;
+  color: #333;
+}
+
+
+.container {
+  width: 90%;
+  max-width: 1500px;
+  margin: 20px auto;
+}
+
+h2 {
+  margin-top: 40px;
+  color: #18196d;
+text-align: center;
+}
+
+h4 {
+  margin-top: 40px;
+  color: #091acd;
+  text-align: center;
+}
+
+/* Form */
+.feedbackForm {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.feedbackForm label {
+  display:block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.feedbackForm input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.feedbackForm button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background: #18196d;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.feedbackForm button:hover {
+  background: #40d6ff;
+}
+
+.confirmation {
+  display: none;
+  margin-top: 15px;
+  padding: 10px;
+  background: #dff0d8;
+  color: #3c763d;
+  border-radius: 5px;
+}
+
+/* Map */
+.map {
+  margin-top: 30px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+iframe {
+  width: 100%;
+  height: 350px;
+  border: none;
+}
+
+/* FAQ */
+.faq {
+  margin-top: 40px;
+}
+
+.faq-item {
+  background: #fff;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.faq-question {
+  padding: 15px;
+  cursor: pointer;
+  font-weight: bold;
+  background: #eee;
+}
+
+.faq-answer {
+  display: none;
+  padding: 15px;
+  border-top: 1px solid #ddd;
+}
+
+.faq-item.active .faq-answer {
+  display: block;
+}
+
+
+
+

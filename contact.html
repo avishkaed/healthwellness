@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/contactus.css">
+    <link rel="stylesheet" href="./css/header.css">
+    <script src="./java/contact.js"></script>
+
+
+</head>
+<body>
+        
+<header>
+  <div class="logo">
+    <img src="./pic/360_F_90930570_1Q0aaTDlXs0xAM6lYNOrwpI7rPBB25su-removebg-preview.png" alt="Logo">
+    <h1 class="name">GreenBite</h1>
+  </div>
+
+  <div id="navlist">
+    <nav>
+      <ul>
+        <li><a href="./index.html">Home</a></li> 
+        <li><a href="./recipes.html">Recipes</a></li>
+        <li><a href="./calculate.html">Calculate</a></li>
+        <li><a href="./workout.html">Workout</a></li>
+        <li><a href="./mindl.html">Mindfulness</a></li>
+        <li><a href="./contact.html">About Us</a></li>   
+        
+      </ul> 
+    </nav>
+  </div>
+  
+  <div id="hamburger">
+    <nav>
+      <div id="menuToggle">
+        <input type="checkbox">
+        <span></span>
+        <span></span>
+        <span></span>
+        <ul id="menu">
+        <li><a href="./index.html">Home</a></li> 
+        <li><a href="./recipes.html">Recipes</a></li>
+        <li><a href="./calculate.html">Calculate</a></li>
+        <li><a href="./workout.html">Workout</a></li>
+        <li><a href="./mindl.html">Mindfulness</a></li>
+        <li><a href="./contact.html">About Us</a></li>   
+        </ul>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+    
+    <section class="about">
+        <div class="about-content">
+        <br>
+        <h2>About Us</h2>
+        <h4><p>At GreenBite, we believe that wellness is a journey, not a destination. 
+            Our mission is to inspire healthy habits through balanced nutrition, 
+            mindful living, and sustainable lifestyle choices. We’re here to guide
+             you every step of the way toward a happier, healthier you.<p></h4>
+        </div>
+    </section>
+
+  <!-- Feedback Form -->
+
+<div class="container">
+  <h2>Send Us Your Feedback</h2>
+  <form id="feedbackForm" class="feedbackForm">
+    <label for="name">Name *</label>
+    <input type="text" id="name" required>
+    
+
+    <label for="email">Email *</label>
+    <input type="email" id="email" required>
+
+    <label for="message">Message *</label>
+    <textarea id="message" rows="5" required></textarea>
+
+    <button type="submit">Submit Feedback</button>
+    <div class="confirmation" id="confirmationMsg"> Thank you! Your feedback has been received.</div>
+  </form>
+
+  <!--map-->
+   <h2>Find Us</h2>
+  <div class="map">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3162.959456915894!2d127.02762131530903!3d37.497942979810886!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357ca158c38e2577%3A0x92ec8f3e34ad7e7!2sGreen%20Bite%20HQ!5e0!3m2!1sen!2s!4v1694549167312!5m2!1sen!2s"
+      allowfullscreen="" loading="lazy"></iframe>
+  </div>
+
+ 
+  <!-- FAQ -->
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq">
+    <div class="faq-item">
+      <div class="faq-question"> What is GreenBite's mission?</div>
+      <div class="faq-answer">Our mission is to inspire healthier lifestyles through balanced nutrition, mindful living, and sustainable wellness habits.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Who can benefit from Green Bite programs?</div>
+      <div class="faq-answer">Anyone looking to improve their health, wellness, or mindfulness can benefit—whether you're a beginner or already living a healthy lifestyle.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question"> Are your programs suitable for all ages?</div>
+      <div class="faq-answer">Yes! Our guidance is designed to be adaptable for different age groups and fitness levels.</div>
+    </div>
+  </div>
+</div>
+
+
+
+
+</main>
+
+<footer>
+<div class="footer-content">
+  <div class="footer-section left">
+      <h3>Useful Links</h3>
+      <ul>
+        <li><a href="./aboutus.html" target="_blank">About us</a></li>
+        <li><a href="https://online.com/ContactUs" target="_blank">Contact us</a></li>
+        <li><a href="https://online.com/Faq" target="_blank">FAQ</a></li>
+        <li><a href="https://online.com/TermConditions" target="_blank">Terms & Conditions</a></li>
+        <li><a href="https://online.com/ReturnPolicy" target="_blank">Retrun Policy</a></li>
+      </ul>
+  </div>
+
+  
+  <div class="footer-section middle">
+      <div class="newsletter">
+        <h3>Subscribe to our Newsletter</h3>
+        <form id="newsletter-form">
+          <input type="email" id="newsletter-email" placeholder="Enter your email" required>
+          <button type="submit">Subscribe</button>
+        </form>
+        <p id="newsletter-msg"></p>
+      </div>
+  </div>
+
+
+  <div class="footer-section right">
+      <h3>Follow Us</h3>
+      <div class="social-media">
+        <a href="https://web.facebook.com" target="_blank">
+          <img src="./pic/facebook.png" alt="Facebook">
+        </a>
+        <a href="https://twitter.com" target="_blank">
+          <img src="./pic/twitter.png"alt="Twitter">
+        </a>
+        <a href="https://www.instagram.com" target="_blank">
+          <img src="./pic/instagram.png" alt="Instgram">
+        </a>
+        <a href="https://www.youtube.com" target="_blank">
+          <img src="./pic/youtube.png" alt="YouTube">
+        </a>
+      </div>
+  </div>
+</div>
+</footer>
+</body>
+</html>

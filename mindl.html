@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mindfulness Practice</title>
+  <link rel="stylesheet" href="./css/header.css">
+ <link rel="stylesheet" href="./css/mind.css">
+ <script src="./java/mind.js"></script>
+
+
+</head>
+<body>
+<header>
+  <div class="logo">
+    <img src="./pic/360_F_90930570_1Q0aaTDlXs0xAM6lYNOrwpI7rPBB25su-removebg-preview.png" alt="Logo">
+    <h1 class="name">GreenBite</h1>
+  </div>
+
+  <div id="navlist">
+    <nav>
+      <ul>
+        <li><a href="./index.html">Home</a></li> 
+        <li><a href="./recipes.html">Recipes</a></li>
+        <li><a href="./calculate.html">Calculate</a></li>
+        <li><a href="./workout.html">Workout</a></li>
+        <li><a href="./mindl.html">Mindfulness</a></li>
+        <li><a href="./contact.html">About Us</a></li>   
+        
+      </ul> 
+    </nav>
+  </div>
+  
+  <div id="hamburger">
+    <nav>
+      <div id="menuToggle">
+        <input type="checkbox">
+        <span></span>
+        <span></span>
+        <span></span>
+        <ul id="menu">
+        <li><a href="./index.html">Home</a></li> 
+        <li><a href="./recipes.html">Recipes</a></li>
+        <li><a href="./calculate.html">Calculate</a></li>
+        <li><a href="./workout.html">Workout</a></li>
+        <li><a href="./mindl.html">Mindfulness</a></li>
+        <li><a href="./contact.html">About Us</a></li>   
+        </ul>
+      </div>
+    </nav>
+  </div>
+</header>
+<section class="hero">
+    <img src="./pic/mindfull hero.jpeg" alt="Main Image">
+    <div class="hero-content">
+         <h1 id="quote-text"> "Find peace in the present moment and reconnect with yourself."</h1>
+      
+    </div>
+  </section>
+  <main class="main-content">
+    <section class="mindfulness-section">
+      <h2>Mindful Breathing</h2>
+      <p class="section-description">Center yourself with our guided breathing exercise. Follow the animation and text prompts to regulate your breath and find calm.</p>
+      <div class="breathing-container">
+        <div class="breathing-circle">
+          <span id="breathing-text">Breathe In</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="mindfulness-section">
+      <h2>Meditation Timer</h2>
+      <p class="section-description">Use this Pomodoro timer to focus during meditation or work sessions. Completed sessions are saved to track your progress.</p>
+      <div class="timer-section">
+        <div id="pomodoro-timer" class="timer">25:00</div>
+        <div class="timer-controls">
+          <button id="start-timer-btn" class="timer-btn">Start</button>
+          <button id="pause-timer-btn" class="timer-btn">Pause</button>
+          <button id="reset-timer-btn" class="timer-btn">Reset</button>
+        </div>
+        <p class="session-tracker">Completed sessions: <span id="session-count">0</span></p>
+      </div>
+    </section>
+      
+    <section class="mindfulness-section">
+      <h2>Ambient Sounds</h2>
+      <p class="section-description">Enhance your relaxation with calming background sounds. Choose an option below to play, and click 'Off' to stop.</p>
+      <div class="ambient-sound-section">
+        <div class="sound-controls">
+          <button class="sound-btn" data-sound="rain"> Rain</button>
+          <button class="sound-btn" data-sound="waves">Waves</button>
+          <button class="sound-btn active" data-sound="off"> Off</button>
+        </div>
+        <audio id="rain-audio" src="assets/audios/rain.mp3" loop></audio>
+        <audio id="waves-audio" src="assets/audios/waves.mp3" loop></audio>
+      </div>
+    </section>
+  </main>
+
+<footer>
+<div class="footer-content">
+  <div class="footer-section left">
+      <h3>Useful Links</h3>
+      <ul>
+        <li><a href="./aboutus.html" target="_blank">About us</a></li>
+        <li><a href="https://online.com/ContactUs" target="_blank">Contact us</a></li>
+        <li><a href="https://online.com/Faq" target="_blank">FAQ</a></li>
+        <li><a href="https://online.com/TermConditions" target="_blank">Terms & Conditions</a></li>
+        <li><a href="https://online.com/ReturnPolicy" target="_blank">Retrun Policy</a></li>
+      </ul>
+  </div>
+
+  
+  <div class="footer-section middle">
+      <div class="newsletter">
+      <h3>Subscribe to our Newsletter</h3>
+      <form id="newsletter-form">
+        <input type="email" id="newsletter-email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+      <p id="newsletter-msg"></p>
+    </div>
+  </div>
+
+
+  <div class="footer-section right">
+      <h3>Follow Us</h3>
+      <div class="social-media">
+        <a href="https://web.facebook.com" target="_blank">
+          <img src="./pic/facebook.png" alt="Facebook">
+        </a>
+        <a href="https://twitter.com" target="_blank">
+          <img src="./pic/twitter.png"alt="Twitter">
+        </a>
+        <a href="https://www.instagram.com" target="_blank">
+          <img src="./pic/instagram.png" alt="Instgram">
+        </a>
+        <a href="https://www.youtube.com" target="_blank">
+          <img src="./pic/youtube.png" alt="YouTube">
+        </a>
+      </div>
+  </div>
+</div>
+</footer>
+</body>
+
+</html>

@@ -1,0 +1,89 @@
+.workout {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: linear-gradient(145deg, #ffffff, #f5f7fa);
+  border-radius: 1rem;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+}
+
+.workout h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #2d2a72;
+}
+
+.workout form {
+  display: grid;
+  gap: 1rem;
+}
+
+.workout label {
+  font-weight: 500;
+  color: #333;
+}
+
+.workout select, 
+.workout button {
+  padding: 0.8rem 1rem;
+  border-radius: 0.6rem;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  width: 100%;
+}
+
+.workout select:focus {
+  border-color: #2d2a72;
+  outline: none;
+}
+
+.workout button {
+  background: #2d2a72;
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.workout button:hover {
+  background: #44c6dd;
+}
+
+#workout-result {
+  margin-top: 20px;
+  padding: 1.2rem;
+  background: #e9f7ef;
+  border-radius: 0.8rem;
+  border: 1px solid #c5e5d3;
+  font-size: 1rem;
+}
+
+#timer-display {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-top: 1rem;
+  color: #2d2a72;
+}
+
+/*Mobile Responsiveness */
+@media (max-width: 600px) {
+  .workout {
+    padding: 1.2rem;
+    margin: 1rem;
+  }
+  .workout h2 {
+    font-size: 1.4rem;
+  }
+  .workout select, 
+  .workout button {
+    font-size: 0.9rem;
+    padding: 0.7rem;
+  }
+  #timer-display {
+    font-size: 1.4rem;
+  }
+  #workout-result {
+    font-size: 0.95rem;
+  }
+}

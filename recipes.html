@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/recipes.css">
+</head>
+<body>
+        
+<header>
+  <div class="logo">
+    <img src="./pic/360_F_90930570_1Q0aaTDlXs0xAM6lYNOrwpI7rPBB25su-removebg-preview.png" alt="Logo">
+    <h1 class="name">GreenBite</h1>
+  </div>
+
+  <div id="navlist">
+    <nav>
+      <ul>
+        <li><a href="./index.html">Home</a></li> 
+        <li><a href="./recipes.html">Recipes</a></li>
+        <li><a href="./calculate.html">Calculate</a></li>
+        <li><a href="./workout.html">Workout</a></li>
+        <li><a href="./mindl.html">Mindfulness</a></li>
+        <li><a href="./contact.html">About Us</a></li>   
+        
+      </ul> 
+    </nav>
+  </div>
+  
+  <div id="hamburger">
+    <nav>
+      <div id="menuToggle">
+        <input type="checkbox">
+        <span></span>
+        <span></span>
+        <span></span>
+        <ul id="menu">
+        <li><a href="./index.html">Home</a></li> 
+        <li><a href="./recipes.html">Recipes</a></li>
+        <li><a href="./calculate.html">Calculate</a></li>
+        <li><a href="./workout.html">Workout</a></li>
+        <li><a href="./mindl.html">Mindfulness</a></li>
+        <li><a href="./contact.html">About Us</a></li>   
+        </ul>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+
+
+
+  
+  <!-- Recipes Hero -->
+  <section class="recipes-hero">
+    <h1>“Eat better, live better" </h1>
+    <p>"wholesome meals for every part of your day.”</p>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search recipes by title or ingredient...">
+      <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="breakfast">Breakfast</option>
+        <option value="lunch">Lunch</option>
+        <option value="dinner">Dinner</option>
+      
+      </select>
+    </div>
+  </section>
+
+  <!-- Recipes Grid -->
+  <section class="recipes-section">
+
+    <!-- Recipe 1 -->
+    <div class="recipe-card" onclick="openModal('FishModal')">
+      <img src="./pic/fish tacos.jpg" alt="Grilled Fish Tacos">
+      <div class="recipe-info">
+        <h3>Grilled Fish Tacos</h3>
+        <p> Lunch</p>
+        <button class="view-btn">View Recipe</button>
+      </div>
+    </div>
+
+    <!-- Recipe 2 -->
+    <div class="recipe-card" onclick="openModal('oatmealModal')">
+      <img src="./pic/oats.webp" alt=" Overnight Oats">
+      <div class="recipe-info">
+        <h3>Overnight Oats</h3>
+        <p>Breakfast </p>
+        <button class="view-btn">View Recipe</button>
+      </div>
+    </div>
+
+    <!-- Recipe 3 -->
+    <div class="recipe-card" onclick="openModal('SweetModal')">
+      <img src="./pic/sweet.jpg" alt=" Chicken with Sweet Potato ">
+      <div class="recipe-info">
+        <h3>Chicken with Sweet Potato </h3>
+        <p>Dinner </p>
+        <button class="view-btn">View Recipe</button>
+      </div>
+    </div>
+
+    <!-- Recipe 4 -->
+    <div class="recipe-card" onclick="openModal('avocadoModal')">
+      <img src="./pic/avocado.jpg" alt="Avocado Toast with Egg">
+      <div class="recipe-info">
+        <h3>Avocado Toast with Egg</h3>
+        <p>Breakfast </p>
+        <button class="view-btn">View Recipe</button>
+      </div>
+    </div>
+
+    <!-- Recipe 5 -->
+    <div class="recipe-card" onclick="openModal('ChiaModal')">
+      <img src="./pic/pudding.jpg" alt=" Chia Seed Pudding">
+      <div class="recipe-info">
+        <h3>Chia Seed Pudding </h3>
+        <p>Breakfast </p>
+        <button class="view-btn">View Recipe</button>
+      </div>
+    </div>
+
+    <!-- Recipe 6 -->
+    <div class="recipe-card" onclick="openModal('BellModal')">
+      <img src="./pic/pepper.jpg" alt="Stuffed Bell Peppers">
+      <div class="recipe-info">
+        <h3>Stuffed Bell Peppers</h3>
+        <p>Dinner</p>
+        <button class="view-btn">View Recipe</button>
+      </div>
+    </div>
+
+
+
+    <!-- Recipe 7 -->
+    <div class="recipe-card" onclick="openModal('VeggieModal')">
+      <img src="./pic/roasted veggie.jpg" alt="Roasted Veggie & Hummus Plate">
+      <div class="recipe-info">
+        <h3>Roasted Veggie & Hummus Plate </h3>
+        <p>Lunch </p>
+        <button class="view-btn">View Recipe</button>
+      </div>
+    </div>
+
+    
+    <!-- Recipe 9 -->
+    <div class="recipe-card" onclick="openModal('salmonModal')">
+      <img src="./pic/salmon.webp" alt="Baked Salmon with Veggies">
+      <div class="recipe-info">
+        <h3>Baked Salmon with Veggies</h3>
+        <p>Dinner </p>
+        <button class="view-btn">View Recipe</button>
+      </div>
+    </div>
+
+    <!-- Recipe 10 -->
+    <div class="recipe-card" onclick="openModal('LentilModal')">
+      <img src="./pic/soup.webp" alt="Lentil Soup ">
+      <div class="recipe-info">
+        <h3>Lentil Soup</h3>
+        <p>Lunch </p>
+        <button class="view-btn">View Recipe</button>
+      </div>
+    </div>
+
+<!--cards-->
+
+<!--1-->
+
+<div id="FishModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('FishModal')">&times;</span>
+    <img src="./pic/fish tacos.jpg" alt="Grilled Fish Tacos">
+    <h2>Grilled Fish Tacos</h2>
+    <h3>Ingredients</h3>
+    <ul>
+      <li>Grilled white fish fillets</li>
+      <li>Whole wheat tortillas</li>
+      <li>Cabbage slaw with lime</li>
+      <li>Avocado slices and salsa</li>
+    </ul>
+    <h3>Steps</h3>
+    <ol>
+      <li>Grill fish until cooked and flaky.</li>
+      <li>Warm tortillas and prepare slaw.</li>
+      <li>Assemble tacos with fish, slaw, and toppings.</li>
+    </ol>
+    <h3>Nutrition Info</h3>
+    <table>
+    <tr><th>Calories</th><th>Protein</th><th>Fat</th><th>Carbs</th></tr>
+    <tr><td>420</td><td>32g</td><td>12g</td><td>48g</td></tr>
+  </table>
+  </div>
+</div>
+
+<!--2-->
+
+<div id="oatmealModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('oatmealModal')">&times;</span>
+    <img src="./pic/oats.webp" alt="Overnight Oats">
+    <h2>Overnight Oats</h2>
+    <h3>Ingredients</h3>
+    <ul>
+      <li>Rolled oats</li>
+      <li>Almond milk or Greek yogurt</li>
+      <li>Chia seeds</li>
+      <li>Fresh fruits and honey</li>
+    </ul>
+    <h3>Steps</h3>
+    <ol>
+      <li>Mix oats, chia, and milk in a jar.</li>
+      <li>Refrigerate overnight or 6–8 hours.</li>
+      <li>Top with fruits and honey before serving.</li>
+    </ol>
+    <h3>Nutrition Info</h3>
+    <table>
+      <tr><th>Calories</th><th>Protein</th><th>Fat</th><th>Carbs</th></tr>
+      <tr><td>350</td><td>12g</td><td>9g</td><td>52g</td></tr>
+    </table>
+  </div>
+</div>
+
+<!--3-->
+<div id="SweetModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('SweetModal')">&times;</span>
+    <img src="./pic/sweet.jpg" alt="Chicken with sweet Potato ">
+    <h2>Chicken with sweet Potato</h2>
+    <h3>Ingredients</h3>
+    <ul>
+      <li>Boneless chicken breast</li>
+      <li>Sweet potatoes, cut into wedges</li>
+      <li>Olive oil and garlic</li>
+      <li>Green beans or broccoli</li>
+    </ul>
+    <h3>Steps</h3>
+    <ol>
+      <li>Season chicken and sweet potatoes with oil and spices.</li>
+      <li>Bake until chicken is cooked and potatoes are crisp.</li>
+      <li>Serve with steamed green beans.</li>
+    </ol>
+    <h3>Nutrition Info</h3>
+    <table>
+      <tr><th>Calories</th><th>Protein</th><th>Fat</th><th>Carbs</th></tr>
+      <tr><td>480</td><td>38g</td><td>14g</td><td>48g</td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- 4 -->
+<div id="avocadoModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('avocadoModal')">&times;</span>
+    <img src="./pic/avocado.jpg" alt="Avocado Toast with Egg">
+    <h2>Avocado Toast with Egg</h2>
+    <h3>Ingredients</h3>
+    <ul>
+      <li>Whole grain bread slices</li>
+      <li>Ripe avocado, smashed</li>
+      <li>Eggs (poached or fried)</li>
+      <li>Salt, pepper, chili flakes</li>
+    </ul>
+    <h3>Steps</h3>
+    <ol>
+      <li>Toast bread until golden.</li>
+      <li>Spread smashed avocado with seasoning.</li>
+      <li>Top with cooked egg and serve warm.</li>
+    </ol>
+    <h3>Nutrition Info</h3>
+    <table>
+      <tr><th>Calories</th><th>Protein</th><th>Fat</th><th>Carbs</th></tr>
+      <tr><td>300</td><td>12g</td><td>18g</td><td>24g</td></tr>
+    </table>
+
+  </div>
+</div>
+
+<!--  5 -->
+<div id="ChiaModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('ChiaModal')">&times;</span>
+    <img src="./pic/pudding.jpg" alt="Chia Seed Pudding">
+    <h2>Chia Seed Pudding</h2>
+    <h3>Ingredients</h3>
+    <ul>
+      <li>Chia seeds</li>
+      <li>Almond milk or coconut milk</li>
+      <li>Vanilla extract or cinnamon</li>
+      <li>Fruit toppings and nuts</li>
+    </ul>
+    <h3>Steps</h3>
+    <ol>
+      <li>Mix chia seeds with milk and flavoring.</li>
+      <li>Refrigerate overnight to thicken.</li>
+      <li>Top with fruits and nuts before eating.</li>
+    </ol>
+    <h3>Nutrition Info</h3>
+    <table>
+      <tr><th>Calories</th><th>Protein</th><th>Fat</th><th>Carbs</th></tr>
+      <tr><td>280</td><td>9g</td><td>14g</td><td>30g</td></tr>
+    </table>
+
+  </div>
+</div>
+
+<!-- 6 -->
+<div id="BellModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('BellModal')">&times;</span>
+    <img src="./pic/pepper.jpg" alt="Stuffed Bell Peppers">
+    <h2>Stuffed Bell Peppers</h2>
+    <h3>Ingredients</h3>
+    <ul>
+      <li>Bell peppers, halved</li>
+      <li>Cooked quinoa or rice</li>
+      <li>Black beans and tomato sauce</li>
+      <li>Shredded cheese</li>
+    </ul>
+    <h3>Steps</h3>
+    <ol>
+      <li>Mix quinoa, beans, and sauce.</li>
+      <li>Stuff peppers and top with cheese.</li>
+      <li>Bake until peppers are tender and cheese melts.</li>
+    </ol>
+    <h3>Nutrition Info</h3>
+    <table>
+      <tr><th>Calories</th><th>Protein</th><th>Fat</th><th>Carbs</th></tr>
+      <tr><td>360</td><td>14g</td><td>10g</td><td>55g</td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- 7 -->
+<div id="VeggieModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('VeggieModal')">&times;</span>
+    <img src="./pic/roasted veggie.jpg" alt="Roasted Veggie & Hummus Plate">
+    <h2>Roasted Veggie & Hummus Plate</h2>
+    <h3>Ingredients</h3>
+    <ul>
+      <li>Carrots, zucchini, sweet potato</li>
+      <li>Olive oil and herbs</li>
+      <li>Hummus</li>
+      <li>Whole wheat pita bread</li>
+    </ul>
+    <h3>Steps</h3>
+    <ol>
+      <li>Chop and roast vegetables with oil and herbs.</li>
+      <li>Warm pita bread and prepare hummus.</li>
+      <li>Serve veggies with hummus and pita.</li>
+    </ol>
+    <h3>Nutrition Info</h3>
+    <table>
+      <tr><th>Calories</th><th>Protein</th><th>Fat</th><th>Carbs</th></tr>
+      <tr><td>400</td><td>12g</td><td>16g</td><td>54g</td></tr>
+    </table>
+  </div>
+</div>
+
+
+<!-- 8 -->
+<div id="salmonModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('salmonModal')">&times;</span>
+    <img src="./pic/salmon.webp" alt="Baked Salmon with veggies">
+    <h2>Baked Salmon with veggies</h2>
+    <h3>Ingredients</h3>
+    <ul>
+      <li>Salmon fillet</li>
+      <li>Broccoli and carrots</li>
+      <li>Olive oil, lemon, garlic</li>
+      <li>Herbs for seasoning</li>
+    </ul>
+    <h3>Steps</h3>
+    <ol>
+      <li>Season salmon with oil, lemon, and herbs.</li>
+      <li>Place salmon and veggies on a baking tray.</li>
+      <li>Bake until salmon is flaky and veggies tender.</li>
+    </ol>
+    <h3>Nutrition Info</h3>
+    <table>
+      <tr><th>Calories</th><th>Protein</th><th>Fat</th><th>Carbs</th></tr>
+      <tr><td>450</td><td>36g</td><td>20g</td><td>28g</td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- 9 -->
+<div id="LentilModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('LentilModal')">&times;</span>
+    <img src="./pic/soup.webp" alt="Lentil Soup">
+    <h2>Lentil Soup</h2>
+    <h3>Ingredients</h3>
+    <ul>
+      <li>Red or green lentils</li>
+      <li>Onions, garlic, carrots</li>
+      <li>Vegetable broth</li>
+      <li>Spices (cumin, turmeric)</li>
+    </ul>
+    <h3>Steps</h3>
+    <ol>
+      <li>Sauté onions, garlic, and carrots in oil.</li>
+      <li>Add lentils, broth, and spices.</li>
+      <li>Simmer until lentils soften and soup thickens.</li>
+    </ol>
+    <h3>Nutrition Info</h3>
+    <table>
+      <tr><th>Calories</th><th>Protein</th><th>Fat</th><th>Carbs</th></tr>
+      <tr><td>310</td><td>17g</td><td>6g</td><td>48g</td></tr>
+    </table>
+  </div>
+</div>
+  </section>
+</main>
+
+
+<footer>
+<div class="footer-content">
+  <div class="footer-section left">
+      <h3>Useful Links</h3>
+      <ul>
+        <li><a href="./aboutus.html" target="_blank">About us</a></li>
+        <li><a href="https://online.com/ContactUs" target="_blank">Contact us</a></li>
+        <li><a href="https://online.com/Faq" target="_blank">FAQ</a></li>
+        <li><a href="https://online.com/TermConditions" target="_blank">Terms & Conditions</a></li>
+        <li><a href="https://online.com/ReturnPolicy" target="_blank">Retrun Policy</a></li>
+      </ul>
+  </div>
+
+  
+  <div class="footer-section middle">
+      <div class="newsletter">
+      <h3>Subscribe to our Newsletter</h3>
+      <form id="newsletter-form">
+        <input type="email" id="newsletter-email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+      <p id="newsletter-msg"></p>
+    </div>
+  </div>
+
+
+  <div class="footer-section right">
+      <h3>Follow Us</h3>
+      <div class="social-media">
+        <a href="https://web.facebook.com" target="_blank">
+          <img src="./pic/facebook.png" alt="Facebook">
+        </a>
+        <a href="https://twitter.com" target="_blank">
+          <img src="./pic/twitter.png"alt="Twitter">
+        </a>
+        <a href="https://www.instagram.com" target="_blank">
+          <img src="./pic/instagram.png" alt="Instgram">
+        </a>
+        <a href="https://www.youtube.com" target="_blank">
+          <img src="./pic/youtube.png" alt="YouTube">
+        </a>
+      </div>
+  </div>
+</div>
+</footer>
+<script src="./java/recipes.js"></script>
+</body>
+</html>

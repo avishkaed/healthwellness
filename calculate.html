@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenBite | Calorie Calculator</title>
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/cal.css">
+    <script src="./java/cal.js" defer></script>
+</head>
+<body>
+        
+<header>
+  <div class="logo">
+    <img src="./pic/360_F_90930570_1Q0aaTDlXs0xAM6lYNOrwpI7rPBB25su-removebg-preview.png" alt="Logo">
+    <h1 class="name">GreenBite</h1>
+  </div>
+
+  <div id="navlist">
+    <nav>
+      <ul>
+        <li><a href="./index.html">Home</a></li> 
+        <li><a href="./recipes.html">Recipes</a></li>
+        <li><a href="./calculate.html" class="active">Calculate</a></li>
+        <li><a href="./workout.html">Workout</a></li>
+        <li><a href="./mindl.html">Mindfulness</a></li>
+        <li><a href="./contact.html">About Us</a></li>   
+      </ul> 
+    </nav>
+  </div>
+  
+  <div id="hamburger">
+    <nav>
+      <div id="menuToggle">
+        <input type="checkbox">
+        <span></span>
+        <span></span>
+        <span></span>
+        <ul id="menu">
+        <li><a href="./index.html">Home</a></li> 
+          <li><a href="./recipes.html">Recipes</a></li>
+          <li><a href="./calculate.html" class="active">Calculate</a></li>
+          <li><a href="./workout.html">Workout</a></li>
+          <li><a href="./mindl.html">Mindfulness</a></li>
+          <li><a href="./contact.html">About Us</a></li>   
+        </ul>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="calculator">
+    <h2>Calorie & Nutrition Calculator</h2>
+    <form id="calorie-form">
+      <label for="age">Age (years):</label>
+      <input type="number" id="age" required>
+
+      <label for="gender">Gender:</label>
+      <select id="gender" required>
+        <option value="">--Select--</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+      </select>
+
+      <label for="height">Height (cm):</label>
+      <input type="number" id="height" required>
+
+      <label for="weight">Weight (kg):</label>
+      <input type="number" id="weight" required>
+
+      <label for="activity">Activity Level:</label>
+      <select id="activity" required>
+        <option value="">--Select--</option>
+        <option value="1.2">Sedentary</option>
+        <option value="1.375">Lightly active</option>
+        <option value="1.55">Moderately active</option>
+        <option value="1.725">Very active</option>
+        <option value="1.9">Super active</option>
+      </select>
+
+      <button type="submit">Calculate</button>
+    </form>
+
+    <div id="results" class="results hidden">
+      <h3>Results</h3>
+      <p id="bmr"></p>
+      <p id="tdee"></p>
+
+      <div class="macros">
+        <p>Macronutrient Breakdown:</p>
+        <div class="macro">
+          <label>Carbohydrates:</label>
+          <progress id="carbs-bar" max="100" value="0"></progress>
+          <span id="carbs"></span>
+        </div>
+        <div class="macro">
+          <label>Protein:</label>
+          <progress id="protein-bar" max="100" value="0"></progress>
+          <span id="protein"></span>
+        </div>
+        <div class="macro">
+          <label>Fat:</label>
+          <progress id="fat-bar" max="100" value="0"></progress>
+          <span id="fat"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-section left">
+        <h3>Useful Links</h3>
+        <ul>
+          <li><a href="./aboutus.html" target="_blank">About us</a></li>
+          <li><a href="https://online.com/ContactUs" target="_blank">Contact us</a></li>
+          <li><a href="https://online.com/Faq" target="_blank">FAQ</a></li>
+          <li><a href="https://online.com/TermConditions" target="_blank">Terms & Conditions</a></li>
+          <li><a href="https://online.com/ReturnPolicy" target="_blank">Return Policy</a></li>
+        </ul>
+    </div>
+
+    <div class="footer-section middle">
+      <div class="newsletter">
+        <h3>Subscribe to our Newsletter</h3>
+        <form id="newsletter-form">
+          <input type="email" id="newsletter-email" placeholder="Enter your email" required>
+          <button type="submit">Subscribe</button>
+        </form>
+        <p id="newsletter-msg"></p>
+      </div>
+    </div>
+
+    <div class="footer-section right">
+      <h3>Follow Us</h3>
+      <div class="social-media">
+        <a href="https://web.facebook.com" target="_blank">
+          <img src="./pic/facebook.png" alt="Facebook">
+        </a>
+        <a href="https://twitter.com" target="_blank">
+          <img src="./pic/twitter.png" alt="Twitter">
+        </a>
+        <a href="https://www.instagram.com" target="_blank">
+          <img src="./pic/instagram.png" alt="Instagram">
+        </a>
+        <a href="https://www.youtube.com" target="_blank">
+          <img src="./pic/youtube.png" alt="YouTube">
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
